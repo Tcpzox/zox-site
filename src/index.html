@@ -1,0 +1,191 @@
+    <section class="hero shell" aria-labelledby="headline">
+      <div class="intro">
+        <a class="release" href="changelog.html">
+          <span class="version">{{tag}} v0.1.10</span> What&rsquo;s new {{right}}
+        </a>
+        <h1 id="headline">Your flags.<br><span>Your rules.</span></h1>
+        <p class="lede">Manage FastFlags on any version of Roblox for Windows, even when you use a third-party launcher.</p>
+        <div class="actions">
+          <a class="button" href="download.html">{{windows}} Download for Windows</a>
+          <a class="button secondary" href="features.html">Explore features {{arrow}}</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="flag-stage">
+          <img class="still" src="assets/zox-flag.webp" alt="" width="1536" height="1024" fetchpriority="high">
+          <svg class="pole" aria-hidden="true" viewBox="0 0 1500 1000">
+            <defs>
+              <linearGradient id="metal">
+                <stop stop-color="#080808"/><stop offset=".09" stop-color="#cdcdcd"/>
+                <stop offset=".19" stop-color="#474747"/><stop offset=".43" stop-color="#020202"/>
+                <stop offset=".78" stop-color="#161616"/><stop offset=".9" stop-color="#888"/><stop offset="1"/>
+              </linearGradient>
+            </defs>
+            <g transform="translate(98 57) rotate(-14.9)">
+              <rect width="27" height="1030" rx="6" fill="url(#metal)" stroke="#282828"/>
+              <rect x="-6" y="0" width="39" height="43" rx="8" fill="url(#metal)" stroke="#707070"/>
+              <ellipse cx="13" cy="40" rx="19" ry="4" fill="#050505" stroke="#303030"/>
+            </g>
+          </svg>
+          <canvas aria-hidden="true" width="960" height="640"></canvas>
+          <template>{{wordmark}}</template>
+          <div class="wind-controls" hidden>
+            <button type="button" class="icon-link breeze" aria-label="Add a gust of wind" title="Add a gust of wind">{{wind}}</button>
+            <button type="button" class="icon-link pause" aria-label="Pause flag animation">{{pause}}{{play}}</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell demo-block" id="preview" aria-label="Playground">
+      <noscript><a class="text-link" href="features.html#screenshots">Browse the app screenshots {{arrow}}</a></noscript>
+      <div class="preview" hidden>
+        <div class="preview-heading">
+          <div class="play-tabs" role="tablist" aria-label="Playground">
+            <button id="snake-tab" role="tab" aria-controls="snake" aria-selected="true">{{game}} Snake</button>
+            <button id="preview-tab" role="tab" aria-controls="app-demo" aria-selected="false" tabindex="-1">{{screen}} App preview</button>
+          </div>
+          <a class="text-link" href="features.html#screenshots">Screenshots {{arrow}}</a>
+        </div>
+        <section class="arcade" id="snake" role="tabpanel" aria-labelledby="snake-tab">
+          <div class="snake-field">
+            <canvas tabindex="0" width="896" height="544" aria-label="Snake board. Steer with the arrow keys, WASD or swipes. Space starts or pauses." aria-describedby="snake-help"></canvas>
+            <div class="snake-message" hidden>
+              <strong></strong>
+              <span></span>
+              <button class="button resume">{{play}} <span>Resume</span></button>
+            </div>
+          </div>
+          <div class="game-panel">
+            <div class="game-title">
+              <h2>
+                <svg role="img" aria-label="Snake" viewBox="0 0 35 7" fill="currentColor">
+                  <path d="M1 0h5v1.5H1.7v1.3H5v.7h1V6H5v1H0V5.5h4.3V4.2H1v-.7H0V1h1Z"/>
+                  <path d="M7.3 7V0H9v1.5h1.4V3h1.4v1.4h.3V0h1.6v7H12V5.6h-1.5V4.1H9.1V7Z"/>
+                  <path fill-rule="evenodd" d="M15 7V1h1V0h4v1h1v6h-1.7V5h-2.6v2Zm1.7-5.5v2h2.6v-2Z"/>
+                  <path d="M22.4 0h1.7v2.7h1.3V1.3h1.3V0h1.8v1.7h-1.3v1.1H26v1.4h1.2v1.1h1.3V7h-1.8V5.7h-1.3V4.3h-1.3V7h-1.7Z"/>
+                  <path d="M30 0h5v1.5h-3.3v1.3h2.8v1.4h-2.8v1.3H35V7h-5Z"/>
+                </svg>
+              </h2>
+              <button class="icon-link sound" type="button" aria-label="Game sound" aria-pressed="false" title="Enable sound">{{muted}}{{audio}}</button>
+            </div>
+            <div class="scoreboard">
+              <div><span>{{flag}} Score</span><output class="points">000</output></div>
+              <div><span>{{crown}} Best</span><output class="best">000</output></div>
+            </div>
+            <p id="snake-help">Collect flags. Avoid the walls and your own tail.</p>
+            <fieldset class="speeds">
+              <legend>Speed</legend>
+              <label><input type="radio" name="speed" value="190">Chill</label>
+              <label><input type="radio" name="speed" value="142" checked>Classic</label>
+              <label><input type="radio" name="speed" value="99">Turbo</label>
+            </fieldset>
+            <div class="game-actions">
+              <button class="button start-game">{{play}} <span>Start game</span></button>
+              <button class="icon-link reset-game" aria-label="Reset game" title="Reset game">{{reset}}</button>
+            </div>
+            <p class="keys"><kbd>WASD</kbd> or <kbd>↑ ← ↓ →</kbd> to steer</p>
+            <p class="touch-hint">Swipe the board or use the arrows to steer.</p>
+          </div>
+          <div class="steer" role="group" aria-label="Steer snake">
+            <button class="icon-link" data-turn="left" aria-label="Turn left">{{arrow}}</button>
+            <button class="icon-link" data-turn="up" aria-label="Turn up">{{arrow}}</button>
+            <button class="icon-link" data-turn="down" aria-label="Turn down">{{arrow}}</button>
+            <button class="icon-link" data-turn="right" aria-label="Turn right">{{arrow}}</button>
+          </div>
+          <span class="sr-only" role="status"></span>
+        </section>
+        <div class="demo" id="app-demo" role="tabpanel" aria-labelledby="preview-tab" hidden>
+          <div class="demo-bar">
+            <img src="assets/wordmark.svg" alt="Zox" width="52" height="18">
+            <span>Sample data</span>
+            <button class="quiet reset-demo">{{reset}} Reset<span> preview</span></button>
+          </div>
+          <div class="demo-content">
+            <div class="demo-nav" aria-label="Preview screens" role="group">
+              <button data-view="flags" aria-pressed="true">{{flag}} Flag Manager</button>
+              <button data-view="presets" aria-pressed="false">{{stack}} Presets</button>
+              <button data-view="listfix" aria-pressed="false">{{split}} Listfix</button>
+              <button data-view="appearance" aria-pressed="false">{{sliders}} Appearance</button>
+            </div>
+            <div class="demo-body">
+              <section id="flags" aria-labelledby="flags-title">
+                <div class="demo-head"><h3 id="flags-title">Flag Manager</h3><output id="selection"></output></div>
+                <p>Toggle a flag or change a value. Your edits stay in this preview.</p>
+                <div class="demo-table"></div>
+                <button class="quiet open-presets">{{save}} Save as preset</button>
+              </section>
+              <section id="presets" hidden>
+                <h3>Presets</h3>
+                <p>Save your current choices or load a sample in the Flag Manager.</p>
+                <form class="save-preset">
+                  <input name="name" placeholder="Preset name" aria-label="Preset name" autocomplete="off" maxlength="24" required>
+                  <button class="button secondary">{{save}} Save preset</button>
+                </form>
+                <div class="custom-presets"></div>
+                <div class="preset-options"></div>
+              </section>
+              <section id="listfix" hidden>
+                <h3>Listfix</h3>
+                <p>Split the sample list into parts. Mark each result to keep track of what you tested.</p>
+                <div class="parts"></div>
+                <div class="part-detail"></div>
+                <div class="actions marks">
+                  <button class="button" data-mark="Passed">{{check}} Passed</button>
+                  <button class="button secondary" data-mark="Crashed">{{close}} Crashed</button>
+                  <button class="quiet" data-mark="">Clear mark</button>
+                </div>
+              </section>
+              <section id="appearance" hidden>
+                <h3>Appearance</h3>
+                <p>Try Zox&rsquo;s background controls on this window.</p>
+                <label class="demo-row">Background<select id="backdrop"><option>Pure black</option><option>Artwork</option></select></label>
+                <label class="demo-row">Image opacity<output for="opacity">45%</output><input type="range" min="10" max="85" value="45" id="opacity"></label>
+                <label class="demo-row">Image blur<output for="blur">4 px</output><input type="range" min="0" max="25" value="4" id="blur"></label>
+              </section>
+            </div>
+          </div>
+          <div class="demo-foot">
+            <span role="status" id="demo-status">Preview only</span>
+            <button class="quiet undo-demo" disabled>{{reset}} Undo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="auto" aria-labelledby="auto-title">
+      <div class="shell mini">
+        <div>
+          <h2 id="auto-title">Ready when<br>Roblox starts.</h2>
+          <dl class="features">
+            <div>
+              <dt><svg aria-hidden="true" class="icon"><use href="#i-flag"></use></svg> FastFlag library</dt>
+              <dd>Search more than 23,000 community-tracked flags or add a name and value yourself.</dd>
+            </div>
+            <div>
+              <dt><svg aria-hidden="true" class="icon"><use href="#i-stack"></use></svg> Presets</dt>
+              <dd>Save different setups by name. Replace the full list or merge a preset with your current flags.</dd>
+            </div>
+            <div>
+              <dt><svg aria-hidden="true" class="icon"><use href="#i-bolt"></use></svg> Auto-inject</dt>
+              <dd>Zox applies your flags when Roblox opens and keeps them active in the background.</dd>
+            </div>
+          </dl>
+          <a class="text-link explore" href="features.html">Explore all features {{arrow}}</a>
+        </div>
+        <figure>
+          <img src="assets/mini-mode.png" width="744" height="400" loading="lazy" alt="Zox Mini Mode waiting for Roblox to open with auto-inject enabled.">
+          <figcaption>Mini Mode keeps the manager out of the way while you play.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+
+    <section class="shell closing">
+      <h2>Join the Zox community.</h2>
+      <p>Share your setup, ask for help, and follow each release.</p>
+      <div class="actions">
+        <a class="button" href="{{invite}}" target="_blank" rel="noopener noreferrer">{{discord}} Join Discord {{external}}</a>
+        <a class="text-link" href="community.html">Community &amp; FAQ {{arrow}}</a>
+      </div>
+    </section>

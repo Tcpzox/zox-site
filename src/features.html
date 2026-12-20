@@ -1,0 +1,231 @@
+    <section class="shell page-intro" aria-labelledby="page-title">
+      <h1 id="page-title">Explore Zox.</h1>
+      <p>Search all 17 sections, from the launcher to the community board.</p>
+      <div class="tools" hidden>
+        <label class="search-field">{{search}}<input type="search" placeholder="Search features and options" aria-label="Search features and options"><kbd>Ctrl K</kbd></label>
+        <a href="#screenshots" class="text-link">{{screen}} See screenshots {{right}}</a>
+      </div>
+    </section>
+    <div class="shell catalog">
+      <aside class="categories" hidden>
+        <button data-group="all" aria-pressed="true">All features <span>17</span></button>
+        <button data-group="launcher-overview" aria-pressed="false">Launcher &amp; overview <span>3</span></button>
+        <button data-group="flags-presets" aria-pressed="false">Flags &amp; presets <span>6</span></button>
+        <button data-group="community-tools" aria-pressed="false">Community &amp; tools <span>3</span></button>
+        <button data-group="settings-support" aria-pressed="false">Settings &amp; support <span>5</span></button>
+      </aside>
+      <div class="matches">
+        <p role="status" class="results" hidden></p>
+        <section class="feature-set" id="launcher-overview">
+          <h2>Launcher &amp; overview</h2>
+          <details id="launcher">
+            <summary>{{play}}<span><strong>Launcher</strong><small>Use any Windows version of Roblox, including sessions started by third-party launchers.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Installation picker</dt><dd>Choose the official player, Bloxstrap, Voidstrap, Frostap or another launcher. Zox remembers your selection and finds its newest installed version.</dd></div>
+              <div><dt>Rescan and browse</dt><dd>Refresh the list of installed clients or choose a custom installation. The launcher also offers Force close and Quick inject for a running session.</dd></div>
+              <div><dt>Launch preferences</dt><dd>Choose the release channel, client priority, startup flag file and what happens to the Zox window after launch.</dd></div>
+            </dl>
+          </details>
+          <details id="overview">
+            <summary>{{grid}}<span><strong>Overview</strong><small>Check which installation is selected and what changed in your last session.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Live summary</dt><dd>Refresh the client build, saved flag and preset counts, offset totals, Zox version and recent activity.</dd></div>
+              <div><dt>Feature search</dt><dd>Press Ctrl+K in Zox to jump to a page or option. This website offers the same shortcut for feature search.</dd></div>
+            </dl>
+          </details>
+          <details id="mini-mode">
+            <summary>{{mini}}<span><strong>Mini Mode</strong><small>Keep Zox in a small window or in the Windows notification area.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Window behavior</dt><dd>Choose automatic Mini Mode, hide the background window, or close to the tray after launch. Return to the manager or community board from the compact window.</dd></div>
+              <div><dt>Background activity</dt><dd>Zox lowers its priority while the compact window runs alone and restores it when the manager opens.</dd></div>
+            </dl>
+          </details>
+        </section>
+        <section class="feature-set" id="flags-presets">
+          <h2>Flags &amp; presets</h2>
+          <details id="flag-manager">
+            <summary>{{flag}}<span><strong>Flag Manager</strong><small>Edit a whole list or a single flag, with selection, status, verification and undo.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Edit and review</dt><dd>Search by name or value, select matching rows, edit typed values and check individual results. Copy individual entries or a filtered list.</dd></div>
+              <div><dt>Import and export</dt><dd>Import, paste, repair or merge lists. Export everything, passed entries or failures in Zox JSON or name-to-value format.</dd></div>
+              <div><dt>Apply at launch</dt><dd>Choose between the launch file, a manual change and auto-inject when Roblox opens. Settings include verification and background rechecks.</dd></div>
+            </dl>
+          </details>
+          <details id="fast-flags">
+            <summary>{{search}}<span><strong>Fast Flags</strong><small>Search over 23,000 community-tracked flags or define a custom entry.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Library filters</dt><dd>See which flags are already in your list, filter by offset availability or add matching entries in bulk.</dd></div>
+              <div><dt>Value types</dt><dd>Use automatic type detection or choose a boolean, integer, floating-point number or string.</dd></div>
+            </dl>
+          </details>
+          <details id="presets">
+            <summary>{{stack}}<span><strong>Presets</strong><small>Save named configurations and switch between them without retyping values.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Replace or merge</dt><dd>Load an entire preset or combine its values with your current list. Delete old presets or start with the built-in low-graphics Performance pack.</dd></div>
+              <div><dt>Import existing data</dt><dd>The one-time importer brings over flags, presets, offsets and settings from the earlier Python app.</dd></div>
+            </dl>
+          </details>
+          <details id="blacklist">
+            <summary>{{block}}<span><strong>Blacklist</strong><small>Keep specific flags out of future changes, even when importing another list.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Manage exclusions</dt><dd>Block a flag from its manager row, copy one or all blocked names, or remove an exclusion to allow it again.</dd></div>
+            </dl>
+          </details>
+          <details id="listfix">
+            <summary>{{split}}<span><strong>Listfix</strong><small>Track down crashes by testing a large list in smaller parts.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Test history</dt><dd>Set the part size, move between groups and mark each one Passed or Crashed. Marks stay with the flags when the size changes.</dd></div>
+              <div><dt>Test mode</dt><dd>Automatic application and Mini Mode pause during testing. Excluded flags stay out of the test.</dd></div>
+            </dl>
+          </details>
+          <details id="offsets">
+            <summary>{{file}}<span><strong>Offsets</strong><small>Review the two compatibility tables Zox uses for different client builds.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Version matching</dt><dd>View and update flag and struct tables. Settings include custom sources, local imports, exact build matching and fuzzy name matching.</dd></div>
+              <div><dt>Local tables</dt><dd>The Offsets screen also lists local dump tools and the currently loaded table entries. A Roblox update can affect individual features.</dd></div>
+            </dl>
+          </details>
+        </section>
+        <section class="feature-set" id="community-tools">
+          <h2>Community &amp; tools</h2>
+          <details id="community">
+            <summary>{{users}}<span><strong>Community</strong><small>Discover flag lists created by players, share your own and manage your posts.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Search and sort</dt><dd>Find a title, username or flag name. Filter by tags and sort by Latest, Most used or Random. Cached results are available offline.</dd></div>
+              <div><dt>Shared lists</dt><dd>Preview a list, merge or replace, vote and report. Posts support titles, descriptions and tags. You can edit or delete your own posts.</dd></div>
+              <div><dt>Profiles and moderation</dt><dd>My posts includes your saved usernames. Moderation tools cover reports, pinned posts, name reservations and removal.</dd></div>
+            </dl>
+          </details>
+          <details id="tweaks">
+            <summary>{{sliders}}<span><strong>Tweaks</strong><small>Search Windows adjustments by category, with grouped performance packs and individual controls.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Performance packs</dt><dd>Frame rate, latency, process count and GPU profile presets combine related settings.</dd></div>
+              <div><dt>Gaming and input</dt><dd>Game DVR, Game Mode, windowed and fullscreen optimizations, GPU scheduling, startup apps, mouse acceleration, keyboard repeat, menu and focus timing.</dd></div>
+              <div><dt>Power and performance</dt><dd>Power plans, core parking, minimum processor state, USB and disk sleep, power throttling, timers, fast startup, visual effects and file system settings.</dd></div>
+              <div><dt>Network and desktop</dt><dd>DNS cache and resolver options, Delivery Optimization, Winsock and TCP/IP tools, transparency, desktop animations, dark mode, taskbar layout, widgets and wallpaper quality.</dd></div>
+              <div><dt>Privacy and accessibility</dt><dd>Advertising ID, diagnostic data, error reporting, background apps, tips and the Narrator shortcut. Zox can re-read Windows settings. Some maintenance actions are one-way.</dd></div>
+            </dl>
+          </details>
+          <details id="unfair">
+            <summary>{{crosshair}}<span><strong>Unfair</strong><small>Optional gameplay and input tools. Using them can lead to game or account penalties.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Input</dt><dd>Snap Tap, key priorities and groups, auto clicker, key macros and hotkey settings.</dd></div>
+              <div><dt>Camera and overlays</dt><dd>Aimbot, camera field of view and ESP, including player boxes, names, health, distance, skeletons, tracers and silhouettes.</dd></div>
+              <div><dt>Movement and session controls</dt><dd>Fly, walk speed, jump power, noclip, freeze, automatic resume and lag switch. Individual options depend on the game and client build.</dd></div>
+            </dl>
+          </details>
+        </section>
+        <section class="feature-set" id="settings-support">
+          <h2>Settings &amp; support</h2>
+          <details id="settings">
+            <summary>{{gear}}<span><strong>Settings</strong><small>Adjust performance, appearance, background behavior and Discord activity.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Roblox</dt><dd>Frame rate cap and target FPS, NVIDIA texture detail and driver defaults, launch preferences, Roblox priority, channel selection and crash handler options.</dd></div>
+              <div><dt>Activity</dt><dd>Track Roblox play time and optionally display Discord Rich Presence using a custom Discord application ID.</dd></div>
+              <div><dt>Appearance</dt><dd>Choose pure black or custom artwork. Adjust opacity, blur, tint and strength, reset appearance, and control animations, transition speed and notifications.</dd></div>
+              <div><dt>Stream mode and cleanup</dt><dd>Hide sensitive details during streaming. Set cleanup intervals and file ages for caches and logs.</dd></div>
+              <div><dt>Engine and services</dt><dd>Auto-inject, verification, write timing, batch size, offset sources, version matching, recheck intervals and community board preferences.</dd></div>
+            </dl>
+          </details>
+          <details id="device">
+            <summary>{{screen}}<span><strong>Device</strong><small>Generate a machine summary for support without sharing personal identifiers.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Shareable report</dt><dd>Refresh and copy a plain-text report that omits usernames, file paths, hardware serial numbers and network identifiers.</dd></div>
+            </dl>
+          </details>
+          <details id="logs">
+            <summary>{{file}}<span><strong>Logs</strong><small>Filter recent events and copy diagnostic details for a support report.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Log history</dt><dd>Refresh, copy, clear or open the log folder. Copy diagnostics includes the app and client versions, table versions and up to 200 displayed lines.</dd></div>
+            </dl>
+          </details>
+          <details id="updates">
+            <summary>{{reset}}<span><strong>Updates</strong><small>Check GitHub for a new version automatically or update on demand.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Background updates</dt><dd>See the installed version, check for updates without installing, or let Zox stage a release for the next startup.</dd></div>
+            </dl>
+          </details>
+          <details id="about">
+            <summary>{{info}}<span><strong>About</strong><small>Find version details, credits and official Zox links.</small></span><span class="plus" aria-hidden="true"></span></summary>
+            <dl class="feature-details">
+              <div><dt>Local files and links</dt><dd>View runtime information, open the data or logs folder and find the Discord server, YouTube channel, releases and repository links.</dd></div>
+            </dl>
+          </details>
+        </section>
+        <button class="button secondary clear-filter" hidden>Clear filters</button>
+      </div>
+    </div>
+
+    <section class="showcase shell" id="screenshots" aria-labelledby="screen-title">
+      <h2 id="screen-title">Inside Zox</h2>
+      <div class="gallery-tools">
+        <div class="views">
+          <a href="assets/flag-manager.png" id="tab-flag-manager"><svg aria-hidden="true" class="icon"><use href="#i-flag"></use></svg> Flag Manager</a>
+          <a href="assets/overview.png" id="tab-overview"><svg aria-hidden="true" class="icon"><use href="#i-grid"></use></svg> Overview</a>
+          <a href="assets/launcher.png" id="tab-launcher"><svg aria-hidden="true" class="icon"><use href="#i-play"></use></svg> Launcher</a>
+          <a href="assets/tweaks.png" id="tab-tweaks"><svg aria-hidden="true" class="icon"><use href="#i-sliders"></use></svg> Tweaks</a>
+          <a href="assets/settings.png" id="tab-settings"><svg aria-hidden="true" class="icon"><use href="#i-gear"></use></svg> Settings</a>
+        </div>
+        <div class="compact-views" hidden>
+          <label class="screen-picker">
+            <select aria-label="App screenshot"></select>
+            <svg aria-hidden="true" class="icon"><use href="#i-right"></use></svg>
+          </label>
+          <button type="button" class="icon-link previous" aria-label="Previous screenshot"><svg aria-hidden="true" class="icon"><use href="#i-left"></use></svg></button>
+          <button type="button" class="icon-link next" aria-label="Next screenshot"><svg aria-hidden="true" class="icon"><use href="#i-right"></use></svg></button>
+        </div>
+        <button type="button" class="icon-link expand" aria-label="Expand screenshot" title="Expand screenshot" hidden><svg aria-hidden="true" class="icon"><use href="#i-expand"></use></svg></button>
+      </div>
+      <figure class="shot" id="view-flag-manager">
+        <a href="assets/flag-manager.png" aria-label="Enlarge Flag Manager screenshot">
+          <img src="assets/flag-manager.png" width="1600" height="1031" alt="The Zox Flag Manager showing saved flags, values, types and individual checkboxes.">
+        </a>
+        <figcaption>Search your list, edit values, and check which flags Zox applied.</figcaption>
+      </figure>
+      <figure class="shot" id="view-overview" hidden>
+        <a href="assets/overview.png" aria-label="Enlarge Overview screenshot">
+          <img src="assets/overview.png" width="1600" height="1031" alt="The Overview screen showing the selected Roblox installation, saved flags and recent activity." fetchpriority="low">
+        </a>
+        <figcaption>Check your Roblox installation, saved flags, and recent activity at a glance.</figcaption>
+      </figure>
+      <figure class="shot" id="view-launcher" hidden>
+        <a href="assets/launcher.png" aria-label="Enlarge Launcher screenshot">
+          <img src="assets/launcher.png" width="1040" height="880" alt="The Zox launcher with an installation selector and shortcuts to the manager and settings." fetchpriority="low">
+        </a>
+        <figcaption>Choose a Roblox installation. Zox remembers your choice and finds its newest build.</figcaption>
+      </figure>
+      <figure class="shot" id="view-tweaks" hidden>
+        <a href="assets/tweaks.png" aria-label="Enlarge Tweaks screenshot">
+          <img src="assets/tweaks.png" width="1600" height="1031" alt="Windows gaming settings in Zox, including Game Mode and windowed game optimizations." fetchpriority="low">
+        </a>
+        <figcaption>Review Windows gaming settings and undo individual changes from the Tweaks screen.</figcaption>
+      </figure>
+      <figure class="shot" id="view-settings" hidden>
+        <a href="assets/settings.png" aria-label="Enlarge Settings screenshot">
+          <img src="assets/settings.png" width="1600" height="1031" alt="The Settings screen with preferences for matching Roblox versions and keeping flags applied." fetchpriority="low">
+        </a>
+        <figcaption>Choose how Zox handles client updates and keeps your flags applied.</figcaption>
+      </figure>
+    </section>
+
+    <dialog class="viewer" aria-labelledby="viewer-title">
+      <div class="viewer-tools">
+        <button type="button" class="icon-link previous" aria-label="Previous screenshot"><svg aria-hidden="true" class="icon"><use href="#i-left"></use></svg></button>
+        <h2 id="viewer-title" aria-live="polite"></h2>
+        <button type="button" class="icon-link next" aria-label="Next screenshot"><svg aria-hidden="true" class="icon"><use href="#i-right"></use></svg></button>
+        <button type="button" class="icon-link close" aria-label="Close preview" autofocus><svg aria-hidden="true" class="icon"><use href="#i-close"></use></svg></button>
+      </div>
+      <div class="viewer-image">
+        <button type="button" aria-label="Zoom in" class="zoom"><img alt=""></button>
+      </div>
+    </dialog>
+
+
+    <section class="shell closing">
+      <h2>Join the Zox community.</h2>
+      <p>Share your setup, ask for help, and follow each release.</p>
+      <div class="actions">
+        <a class="button" href="{{invite}}" target="_blank" rel="noopener noreferrer">{{discord}} Join Discord {{external}}</a>
+        <a class="text-link" href="community.html">Community &amp; FAQ {{arrow}}</a>
+      </div>
+    </section>

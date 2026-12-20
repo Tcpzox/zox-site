@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
+  <title>ZOX — Changelog</title>
+  <meta name="description" content="See what changed in each Zox release, from the first Windows build to the latest installer.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ZOX — Changelog">
+  <meta property="og:description" content="See what changed in each Zox release, from the first Windows build to the latest installer.">
+  <meta property="og:image" content="assets/zox-social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="assets/zox-social.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  
+</head>
+<body class="page-changelog" id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+    <svg class="symbols" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-github" viewBox="0 0 16 16"><path stroke="none" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" fill="currentColor"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path stroke="none" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z" fill="currentColor"/></symbol>
+    <symbol id="i-windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 1h10.5v10.5H1zm11.8 0H23v10.5H12.8zM1 12.8h10.5V23H1zm11.8 0H23V23H12.8z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 4a1 1 0 0 1 1-1h7l10 10-8 8L3 11Z"/><circle cx="7.5" cy="7.5" r="1"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 21V4c5.5-4 10 4 16 0v11c-6 4-10.5-4-16 0"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4.8a1 1 0 0 1 1.5-.9l12 7.2a1 1 0 0 1 0 1.8l-12 7.2A1 1 0 0 1 6 19.2Z"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M3 7h4m6 0h8M3 17h8m6 0h4"/><circle cx="10" cy="7" r="3"/><circle cx="14" cy="17" r="3"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><path d="m9.6 2.5-.5 2.2-1.9 1.1L5 5.1l-2.4 4 1.8 1.6v2.6l-1.8 1.6 2.4 4 2.2-.7 1.9 1.1.5 2.2h4.8l.5-2.2 1.9-1.1 2.2.7 2.4-4-1.8-1.6v-2.6l1.8-1.6-2.4-4-2.2.7-1.9-1.1-.5-2.2Z"/><circle cx="12" cy="12" r="3.4"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V4a1 1 0 0 1 1-1h5m6 0h5a1 1 0 0 1 1 1v5m0 6v5a1 1 0 0 1-1 1h-5m-6 0H4a1 1 0 0 1-1-1v-5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+    <symbol id="i-stack" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-12h-7Z"/></symbol>
+    <symbol id="i-warning" viewBox="0 0 24 24"><path d="M10.3 4a2 2 0 0 1 3.4 0L22 18a2 2 0 0 1-1.7 3H3.7A2 2 0 0 1 2 18Z"/><path d="M12 9v4m0 4h.01"/></symbol>
+    <symbol id="i-discord" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M20.32 4.37A20 20 0 0 0 15.36 2.8l-.63 1.29a19 19 0 0 0-5.46 0l-.65-1.3a20 20 0 0 0-4.96 1.58C.53 9.03-.33 13.52.09 17.94a20 20 0 0 0 6.08 3.09l1.24-2.02a12 12 0 0 1-1.94-.93l.47-.36c3.81 1.75 8.16 1.75 12.07 0l.48.36c-.64.37-1.29.68-1.96.93l1.23 2.02a20 20 0 0 0 6.13-3.09c.48-5.11-.82-9.58-3.57-13.57ZM8.02 15.26c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43s2.18 1.1 2.16 2.43c0 1.33-.96 2.42-2.16 2.42Zm7.96 0c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43s2.18 1.1 2.16 2.43c0 1.33-.96 2.42-2.16 2.42Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3"/></symbol>
+  <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 8h10a3 3 0 1 0-3-3M2 12h17a2.5 2.5 0 1 0-2.5-2.5M4 16h10a3 3 0 1 1-3 3"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1.6 7M4 4v6h6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h1"/></symbol>
+  <symbol id="i-screen" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8m-4 0v-3"/></symbol>
+  <symbol id="i-split" viewBox="0 0 24 24"><path d="m5 4 5 5m0-5H5v5m9-5h5v5m0-5-7 7v10"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-7.5 14-7.5 14 0M16 5a3.5 3.5 0 0 1 0 7m2 3q4 1 4 5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Zm-9 5 9 5 9-5M12 12v10M7.5 4.5l9 5"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M5 21h14V8l-5-5H5zM14 3v5h5M9 12h6M9 16h5"/></symbol>
+  <symbol id="i-crosshair" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M2 12h5m10 0h5M12 2v5m0 10v5"/></symbol>
+  <symbol id="i-block" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.2"/></symbol>
+  <symbol id="i-mini" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><rect x="12" y="11" width="7" height="6" rx="1"/></symbol>
+    <symbol id="i-game" viewBox="0 0 24 24"><path d="M9 6h6c2-1 4-.3 5 2l2 9c.4 2.5-2 3.5-3.6 2L15 16H9l-3.4 3C4 20.5 1.6 19.5 2 17l2-9c1-2.3 3-3 5-2Z"/><path d="M6.5 11h4M8.5 9v4m7-1h.1m2-2h.1"/></symbol>
+    <symbol id="i-crown" viewBox="0 0 24 24"><path d="m3 7 5 4 4-7 4 7 5-4-2 10H5zm3 13h12"/></symbol>
+    <symbol id="i-audio" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8c2.5 2 2.5 6 0 8m3-11c4 4 4 10 0 14"/></symbol>
+    <symbol id="i-muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zm13 1 5 5m-5 0 5-5"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M4 3h12l5 5v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm3 0v6h9V3M7 21v-7h10v7"/></symbol>
+  </svg>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Zox home">
+        <img src="assets/wordmark.svg" alt="Zox" width="75" height="25">
+      </a>
+      <nav class="nav" aria-label="Primary" id="navigation">
+        <a href="index.html">Overview</a>
+        <a href="features.html">Features</a>
+        <a href="changelog.html" aria-current="page">Changelog</a>
+        <a href="community.html">Community</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-link find-page" type="button" aria-label="Search Zox" title="Search Zox (/)" aria-haspopup="dialog" hidden><svg aria-hidden="true" class="icon"><use href="#i-search"></use></svg></button>
+        <a class="icon-link social" href="https://github.com/Tcpzox/Zox" target="_blank" rel="noopener noreferrer" aria-label="Zox on GitHub" title="GitHub"><svg aria-hidden="true" class="icon"><use href="#i-github"></use></svg></a>
+        <a class="icon-link social" href="https://discord.gg/jedng9tkrC" target="_blank" rel="noopener noreferrer" aria-label="Join the Zox Discord" title="Join Discord"><svg aria-hidden="true" class="icon"><use href="#i-discord"></use></svg></a>
+        <a class="button button-small" href="download.html" aria-label="Download"><svg aria-hidden="true" class="icon"><use href="#i-download"></use></svg> <span>Download</span></a>
+        <button class="icon-link menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Menu" hidden><svg aria-hidden="true" class="icon"><use href="#i-menu"></use></svg><svg aria-hidden="true" class="icon"><use href="#i-close"></use></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="route-wipe" aria-hidden="true"><span></span><span></span><span></span></div>
+  <dialog class="finder" aria-label="Search Zox">
+    <div class="finder-top">
+      <svg aria-hidden="true" class="icon"><use href="#i-search"></use></svg>
+      <input type="search" aria-label="Search pages and features" placeholder="Search pages and features" autocomplete="off" autofocus>
+      <button type="button" class="icon-link" aria-label="Close search"><svg aria-hidden="true" class="icon"><use href="#i-close"></use></svg></button>
+    </div>
+    <div class="destinations">
+      <a href="index.html#snake" data-terms="playground arcade"><svg aria-hidden="true" class="icon"><use href="#i-game"></use></svg><span>Play Snake</span><small>Game</small></a>
+      <a href="index.html#app-demo" data-terms="playground sample"><svg aria-hidden="true" class="icon"><use href="#i-screen"></use></svg><span>App preview</span><small>Demo</small></a>
+      <a href="index.html" data-terms="home"><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg><span>Overview</span><small>Page</small></a>
+      <a href="features.html"><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg><span>Features</span><small>Page</small></a>
+      <a href="changelog.html" data-terms="release history notes versions"><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg><span>Changelog</span><small>Page</small></a>
+      <a href="community.html" data-terms="discord server invite help support"><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg><span>Community</span><small>Page</small></a>
+      <a href="download.html" data-terms="installer portable standalone windows"><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg><span>Download</span><small>Page</small></a>
+      <a href="features.html#screenshots"><svg aria-hidden="true" class="icon"><use href="#i-screen"></use></svg><span>Screenshots</span><small>Gallery</small></a>
+      <a href="community.html#faq"><svg aria-hidden="true" class="icon"><use href="#i-info"></use></svg><span>Frequently asked questions</span><small>FAQ</small></a>
+      <a href="features.html#launcher" data-terms="Use any Windows version of Roblox, including sessions started by third-party launchers."><svg aria-hidden="true" class="icon"><use href="#i-play"></use></svg><span>Launcher</span><small>Feature</small></a>
+      <a href="features.html#overview" data-terms="Check which installation is selected and what changed in your last session."><svg aria-hidden="true" class="icon"><use href="#i-grid"></use></svg><span>Overview</span><small>Feature</small></a>
+      <a href="features.html#mini-mode" data-terms="Keep Zox in a small window or in the Windows notification area."><svg aria-hidden="true" class="icon"><use href="#i-mini"></use></svg><span>Mini Mode</span><small>Feature</small></a>
+      <a href="features.html#flag-manager" data-terms="Edit a whole list or a single flag, with selection, status, verification and undo."><svg aria-hidden="true" class="icon"><use href="#i-flag"></use></svg><span>Flag Manager</span><small>Feature</small></a>
+      <a href="features.html#fast-flags" data-terms="Search over 23,000 community-tracked flags or define a custom entry."><svg aria-hidden="true" class="icon"><use href="#i-search"></use></svg><span>Fast Flags</span><small>Feature</small></a>
+      <a href="features.html#presets" data-terms="Save named configurations and switch between them without retyping values."><svg aria-hidden="true" class="icon"><use href="#i-stack"></use></svg><span>Presets</span><small>Feature</small></a>
+      <a href="features.html#blacklist" data-terms="Keep specific flags out of future changes, even when importing another list."><svg aria-hidden="true" class="icon"><use href="#i-block"></use></svg><span>Blacklist</span><small>Feature</small></a>
+      <a href="features.html#listfix" data-terms="Track down crashes by testing a large list in smaller parts."><svg aria-hidden="true" class="icon"><use href="#i-split"></use></svg><span>Listfix</span><small>Feature</small></a>
+      <a href="features.html#offsets" data-terms="Review the two compatibility tables Zox uses for different client builds."><svg aria-hidden="true" class="icon"><use href="#i-file"></use></svg><span>Offsets</span><small>Feature</small></a>
+      <a href="features.html#community" data-terms="Discover flag lists created by players, share your own and manage your posts."><svg aria-hidden="true" class="icon"><use href="#i-users"></use></svg><span>Community</span><small>Feature</small></a>
+      <a href="features.html#tweaks" data-terms="Search Windows adjustments by category, with grouped performance packs and individual controls."><svg aria-hidden="true" class="icon"><use href="#i-sliders"></use></svg><span>Tweaks</span><small>Feature</small></a>
+      <a href="features.html#unfair" data-terms="Optional gameplay and input tools. Using them can lead to game or account penalties."><svg aria-hidden="true" class="icon"><use href="#i-crosshair"></use></svg><span>Unfair</span><small>Feature</small></a>
+      <a href="features.html#settings" data-terms="Adjust performance, appearance, background behavior and Discord activity."><svg aria-hidden="true" class="icon"><use href="#i-gear"></use></svg><span>Settings</span><small>Feature</small></a>
+      <a href="features.html#device" data-terms="Generate a machine summary for support without sharing personal identifiers."><svg aria-hidden="true" class="icon"><use href="#i-screen"></use></svg><span>Device</span><small>Feature</small></a>
+      <a href="features.html#logs" data-terms="Filter recent events and copy diagnostic details for a support report."><svg aria-hidden="true" class="icon"><use href="#i-file"></use></svg><span>Logs</span><small>Feature</small></a>
+      <a href="features.html#updates" data-terms="Check GitHub for a new version automatically or update on demand."><svg aria-hidden="true" class="icon"><use href="#i-reset"></use></svg><span>Updates</span><small>Feature</small></a>
+      <a href="features.html#about" data-terms="Find version details, credits and official Zox links."><svg aria-hidden="true" class="icon"><use href="#i-info"></use></svg><span>About</span><small>Feature</small></a>
+      <p role="status" hidden>No results. Try a page or feature name.</p>
+    </div>
+    <div class="finder-hint">Use ↑ and ↓ to browse, Enter to open or Esc to close.</div>
+  </dialog>
+  <main id="main">
+    <section class="shell page-intro">
+      <h1>Changelog.</h1>
+      <p>Release highlights for Zox on Windows.</p>
+    </section>
+    <div class="shell rail-grid history">
+      <nav class="version-links" aria-label="Jump to release">
+        <h2>Releases</h2>
+        <a href="#v0.1.10">v0.1.10</a>
+        <a href="#v0.1.9">v0.1.9</a>
+        <a href="#v0.1.8">v0.1.8</a>
+        <a href="#v0.1.7">v0.1.7</a>
+        <a href="#v0.1.6">v0.1.6</a>
+        <a href="#v0.1.5">v0.1.5</a>
+        <a href="#v0.1.4">v0.1.4</a>
+        <a href="#v0.1.3">v0.1.3</a>
+        <a href="#v0.1.2">v0.1.2</a>
+        <a href="#v0.1.1">v0.1.1</a>
+        <a href="#v0.1.0">v0.1.0</a>
+      </nav>
+      <div class="timeline">
+        <article id="v0.1.10">
+          <div class="release-no">v0.1.10 <span>Latest</span></div>
+          <h2>A smaller online installer</h2>
+          <p>The installer now downloads Zox from its GitHub release and checks the file against the published SHA-256 checksum.</p>
+          <p>Setup now requires internet access. It installs directly into the app folder and cleans up the old staging copy.</p>
+          <div class="actions">
+            <a href="download.html" class="button button-small"><svg aria-hidden="true" class="icon"><use href="#i-download"></use></svg> Download</a>
+            <a href="https://github.com/Tcpzox/Zox/releases/tag/v0.1.10" class="text-link" target="_blank" rel="noopener noreferrer">Full release notes <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+          </div>
+        </article>
+        <article id="v0.1.9">
+          <div class="release-no">v0.1.9</div>
+          <h2>Overlay and interface fixes</h2>
+          <p>Player boxes follow the model more closely. The overlay handles off-screen players and rapid movement more consistently.</p>
+          <p>Updated camera behavior and local table handling. Restored the standard Roblox interface.</p>
+          <div class="actions">
+            
+            <a href="https://github.com/Tcpzox/Zox/releases/tag/v0.1.9" class="text-link" target="_blank" rel="noopener noreferrer">Full release notes <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+          </div>
+        </article>
+        <article id="v0.1.8">
+          <div class="release-no">v0.1.8</div>
+          <h2>Feature search and custom artwork</h2>
+          <p>Press Ctrl+K to find a page or setting, including options inside the Roblox and Zox settings tabs.</p>
+          <p>Added local offset tables, artwork tint and strength controls, a texture reset, saved community usernames and Copy diagnostics.</p>
+          <div class="actions">
+            
+            <a href="https://github.com/Tcpzox/Zox/releases/tag/v0.1.8" class="text-link" target="_blank" rel="noopener noreferrer">Full release notes <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+          </div>
+        </article>
+        <article id="v0.1.7">
+          <div class="release-no">v0.1.7</div>
+          <h2>More flexible list imports</h2>
+          <p>Community posts accept flag names without the usual prefix.</p>
+          <p>The posting form accepts a wider range of pasted flag lists.</p>
+          <div class="actions">
+            
+            <a href="https://github.com/Tcpzox/Zox/releases/tag/v0.1.7" class="text-link" target="_blank" rel="noopener noreferrer">Full release notes <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+          </div>
+        </article>
+        <article id="v0.1.6">
+          <div class="release-no">v0.1.6</div>
+          <h2>The community board</h2>
+          <p>Post, discover, vote on and merge flag lists shared by other players.</p>
+          <p>Added tags, search, reporting, cached lists and access through Mini Mode. Background usage and core parking also received fixes.</p>
+          <div class="actions">
+            
+            <a href="https://github.com/Tcpzox/Zox/releases/tag/v0.1.6" class="text-link" target="_blank" rel="noopener noreferrer">Full release notes <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+          </div>
+        </article>
+        <article id="v0.1.5">
+          <div class="release-no">v0.1.5</div>
+          <h2>Faster startup and navigation</h2>
+          <p>The tray icon and installation scans move off the interface thread.</p>
+          <p>The manager restores normal priority when it comes back from Mini Mode. Page transitions use a lighter fade.</p>
+          <div class="actions">
+            
+            <a href="https://github.com/Tcpzox/Zox/releases/tag/v0.1.5" class="text-link" target="_blank" rel="noopener noreferrer">Full release notes <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+          </div>
+        </article>
+        <article id="v0.1.4">
+          <div class="release-no">v0.1.4</div>
+          <h2>Roblox compatibility updates</h2>
+          <p>Updated compatibility tables after a Roblox client change.</p>
+          <p>Improved table loading across releases and handling of grouped entries.</p>
+          <div class="actions">
+            
+            <a href="https://github.com/Tcpzox/Zox/releases/tag/v0.1.4" class="text-link" target="_blank" rel="noopener noreferrer">Full release notes <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+          </div>
+        </article>
+        <article id="v0.1.3">
+          <div class="release-no">v0.1.3</div>
+          <h2>Reliable updates and saved lists</h2>
+          <p>Fixed installation of automatic updates and an issue that could clear the Flag Manager list on startup.</p>
+          <p>The library filter now shows the complete selected table.</p>
+          <div class="actions">
+            
+            <a href="https://github.com/Tcpzox/Zox/releases/tag/v0.1.3" class="text-link" target="_blank" rel="noopener noreferrer">Full release notes <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+          </div>
+        </article>
+        <article id="v0.1.2">
+          <div class="release-no">v0.1.2</div>
+          <h2>New controls in Unfair</h2>
+          <p>The Unfair panel gains aim, ESP, field of view, movement and network options.</p>
+          <p>These options may violate game rules. Their availability depends on the client and game.</p>
+          <div class="actions">
+            
+            <a href="https://github.com/Tcpzox/Zox/releases/tag/v0.1.2" class="text-link" target="_blank" rel="noopener noreferrer">Full release notes <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+          </div>
+        </article>
+        <article id="v0.1.1">
+          <div class="release-no">v0.1.1</div>
+          <h2>Listfix and export options</h2>
+          <p>Divide a list into groups and record which ones pass or crash.</p>
+          <p>Choose a JSON format and export the whole list, passed entries or failures.</p>
+          <div class="actions">
+            
+            <a href="https://github.com/Tcpzox/Zox/releases/tag/v0.1.1" class="text-link" target="_blank" rel="noopener noreferrer">Full release notes <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+          </div>
+        </article>
+        <article id="v0.1.0">
+          <div class="release-no">v0.1.0</div>
+          <h2>The first Windows release</h2>
+          <p>Zox launches with a client picker, Flag Manager, flag search and presets.</p>
+          <p>The initial build also includes automatic application, Mini Mode, settings, device information and logs.</p>
+          <div class="actions">
+            
+            <a href="https://github.com/Tcpzox/Zox/releases/tag/v0.1.0" class="text-link" target="_blank" rel="noopener noreferrer">Full release notes <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="shell">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Back to top"><img src="assets/wordmark.svg" alt="Zox" width="64" height="21"></a>
+          <p>A Windows launcher and FastFlag manager for Roblox.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="download.html">Download</a>
+          <a href="https://discord.gg/jedng9tkrC" target="_blank" rel="noopener noreferrer">Discord</a>
+          <a href="https://github.com/Tcpzox/Zox" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.youtube.com/@tcpzox" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://github.com/Tcpzox/Zox/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">License</a>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <p>Zox is an independent project with no affiliation to Roblox Corporation. Modifying the client may violate Roblox&rsquo;s Terms of Use. Use Zox at your own risk.</p>
+        <span>&copy; 2026 Zox</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

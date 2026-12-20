@@ -1,0 +1,87 @@
+    <section class="shell split-intro">
+      <div class="page-intro">
+        <h1>Join the<br>community.</h1>
+        <p>Meet other Zox users on Discord. Ask for help, compare setups, and hear about releases.</p>
+        <div class="actions">
+          <a class="button" href="{{invite}}" target="_blank" rel="noopener noreferrer">{{discord}} Join Discord {{external}}</a>
+          <button class="button secondary copy-invite" hidden>{{copy}} <span>Copy invite</span></button>
+        </div>
+        <a class="tiny" id="invite-url" href="{{invite}}" target="_blank" rel="noopener noreferrer">{{invite}}</a>
+        <span class="copy-result" role="status"></span>
+      </div>
+      <div class="echo-mark" aria-hidden="true">
+        <svg viewBox="-8 -8 40 40">
+          <defs><path id="echo" d="M20.32 4.37A20 20 0 0 0 15.36 2.8l-.63 1.29a19 19 0 0 0-5.46 0l-.65-1.3a20 20 0 0 0-4.96 1.58C.53 9.03-.33 13.52.09 17.94a20 20 0 0 0 6.08 3.09l1.24-2.02a12 12 0 0 1-1.94-.93l.47-.36c3.81 1.75 8.16 1.75 12.07 0l.48.36c-.64.37-1.29.68-1.96.93l1.23 2.02a20 20 0 0 0 6.13-3.09c.48-5.11-.82-9.58-3.57-13.57Z"/></defs>
+          <use href="#echo" transform="translate(12,12) scale(1.56) translate(-12,-12)" opacity="0.18"/>
+          <use href="#echo" transform="translate(12,12) scale(1.46) translate(-12,-12)" opacity="0.315"/>
+          <use href="#echo" transform="translate(12,12) scale(1.36) translate(-12,-12)" opacity="0.45"/>
+          <use href="#echo" transform="translate(12,12) scale(1.26) translate(-12,-12)" opacity="0.585"/>
+          <use href="#echo" transform="translate(12,12) scale(1.16) translate(-12,-12)" opacity="0.72"/>
+          <use href="#i-discord" x="0" y="0" width="24" height="24"/>
+        </svg>
+      </div>
+    </section>
+    <section class="section board">
+      <div class="shell rail-grid">
+        <div class="rail">
+          <h2>Community board</h2>
+          <p>Browse other players&rsquo; flag lists inside Zox. Share yours with a username and a few tags.</p>
+          <a class="text-link" href="features.html#community">Board features {{arrow}}</a>
+        </div>
+        <dl class="board-info">
+          <div><dt>Find a list</dt><dd>Search by title, author or flag. Filter by tags, sort by popularity or see the latest posts.</dd></div>
+          <div><dt>Keep your changes</dt><dd>Merge into your list and review conflicts, or replace the entire list. Save a preset first if you want to switch back.</dd></div>
+          <div><dt>Share and review</dt><dd>Post from a preset, file or your current list. Vote on entries, report problems and manage your own posts.</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="shell rail-grid">
+        <div class="rail">
+          <h2 id="faq-title">FAQ</h2>
+          <p>Still need help?</p>
+          <a class="text-link" href="https://github.com/Tcpzox/Zox/issues" target="_blank" rel="noopener noreferrer">
+            Open a GitHub issue <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg>
+          </a>
+        </div>
+
+        <div class="rail-body">
+          <div class="faq-list">
+            <details>
+              <summary>Where do I find shared flag lists?<span class="plus" aria-hidden="true"></span></summary>
+              <div class="answer"><p>Open Community in the Zox sidebar, Mini Mode or the tray menu. Use the search box for a title, username or flag name. You can browse without a username. Posting or voting requires one.</p></div>
+            </details>
+
+            <details>
+              <summary>Is Zox free?<span class="plus" aria-hidden="true"></span></summary>
+              <div class="answer"><p>Yes. You can download Zox for free from GitHub and build it for personal use under its source-available license.</p></div>
+            </details>
+
+            <details>
+              <summary>Does it need administrator rights?<span class="plus" aria-hidden="true"></span></summary>
+              <div class="answer"><p>Yes. Zox requests administrator access at startup because it writes FastFlags into the running Roblox client.</p></div>
+            </details>
+
+            <details>
+              <summary>Will Zox work with my launcher?<span class="plus" aria-hidden="true"></span></summary>
+              <div class="answer"><p>Zox supports any Roblox version on Windows, including clients started with third-party launchers such as Bloxstrap, Voidstrap and Frostap. Individual features may need updates when Roblox changes.</p></div>
+            </details>
+
+            <details>
+              <summary>Do I need .NET installed?<span class="plus" aria-hidden="true"></span></summary>
+              <div class="answer"><p>The installer helps you install the runtime if needed. The standalone build includes it. The smaller portable <code>Zox.exe</code> requires the .NET 8 Desktop Runtime.</p></div>
+            </details>
+
+            <details>
+              <summary>Does Zox collect data?<span class="plus" aria-hidden="true"></span></summary>
+              <div class="answer"><p>Zox requires no account and includes no analytics or telemetry. It saves settings, flags and logs in <code>%LOCALAPPDATA%\Zox</code>. It contacts services such as GitHub, Roblox and the community flag tracker. Posting to the community board shares your chosen username and list publicly.</p></div>
+            </details>
+
+            <details>
+              <summary>Can I get banned?<span class="plus" aria-hidden="true"></span></summary>
+              <div class="answer"><p>Zox modifies the Roblox client. Roblox may treat that as a violation of its Terms of Use, and updates can break injection. Use it at your own risk, on your own account.</p></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>

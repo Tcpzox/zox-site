@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
+  <title>ZOX — {{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ZOX — {{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:image" content="assets/zox-social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="assets/zox-social.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  {{scripts}}
+</head>
+<body class="page-{{id}}" id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  {{sprite}}
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Zox home">
+        <img src="assets/wordmark.svg" alt="Zox" width="75" height="25">
+      </a>
+      <nav class="nav" aria-label="Primary" id="navigation">
+        {{nav}}
+      </nav>
+      <div class="header-actions">
+        <button class="icon-link find-page" type="button" aria-label="Search Zox" title="Search Zox (/)" aria-haspopup="dialog" hidden>{{search}}</button>
+        <a class="icon-link social" href="https://github.com/Tcpzox/Zox" target="_blank" rel="noopener noreferrer" aria-label="Zox on GitHub" title="GitHub">{{github}}</a>
+        <a class="icon-link social" href="{{invite}}" target="_blank" rel="noopener noreferrer" aria-label="Join the Zox Discord" title="Join Discord">{{discord}}</a>
+        <a class="button button-small" href="download.html" aria-label="Download"{{downloadCurrent}}>{{download}} <span>Download</span></a>
+        <button class="icon-link menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Menu" hidden>{{menu}}{{close}}</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="route-wipe" aria-hidden="true"><span></span><span></span><span></span></div>
+  <dialog class="finder" aria-label="Search Zox">
+    <div class="finder-top">
+      {{search}}
+      <input type="search" aria-label="Search pages and features" placeholder="Search pages and features" autocomplete="off" autofocus>
+      <button type="button" class="icon-link" aria-label="Close search">{{close}}</button>
+    </div>
+    <div class="destinations">
+      {{destinations}}
+      <p role="status" hidden>No results. Try a page or feature name.</p>
+    </div>
+    <div class="finder-hint">Use ↑ and ↓ to browse, Enter to open or Esc to close.</div>
+  </dialog>
+  <main id="main">
+{{content}}
+  </main>
+  <footer class="footer">
+    <div class="shell">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Back to top"><img src="assets/wordmark.svg" alt="Zox" width="64" height="21"></a>
+          <p>A Windows launcher and FastFlag manager for Roblox.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="download.html">Download</a>
+          <a href="{{invite}}" target="_blank" rel="noopener noreferrer">Discord</a>
+          <a href="https://github.com/Tcpzox/Zox" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.youtube.com/@tcpzox" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://github.com/Tcpzox/Zox/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">License</a>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <p>Zox is an independent project with no affiliation to Roblox Corporation. Modifying the client may violate Roblox&rsquo;s Terms of Use. Use Zox at your own risk.</p>
+        <span>&copy; 2026 Zox</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
