@@ -6,7 +6,7 @@
   const rows = [...document.querySelectorAll(".build")];
   const marker = document.querySelector(".recommended");
   const reasons = [
-    "Choose the installer for shortcuts and help setting up .NET. It needs an internet connection.",
+    "Choose the installer for shortcuts. Extract the zip, then run Zox-Setup.exe.",
     "Choose Portable to use your existing .NET 8 Desktop Runtime.",
     "Choose Standalone to run Zox with its own copy of .NET."
   ];

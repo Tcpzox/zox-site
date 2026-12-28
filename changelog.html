@@ -116,7 +116,7 @@
       <a href="features.html#community" data-terms="Discover flag lists created by players, share your own and manage your posts."><svg aria-hidden="true" class="icon"><use href="#i-users"></use></svg><span>Community</span><small>Feature</small></a>
       <a href="features.html#tweaks" data-terms="Search Windows adjustments by category, with grouped performance packs and individual controls."><svg aria-hidden="true" class="icon"><use href="#i-sliders"></use></svg><span>Tweaks</span><small>Feature</small></a>
       <a href="features.html#unfair" data-terms="Optional gameplay and input tools. Using them can lead to game or account penalties."><svg aria-hidden="true" class="icon"><use href="#i-crosshair"></use></svg><span>Unfair</span><small>Feature</small></a>
-      <a href="features.html#settings" data-terms="Adjust performance, appearance, background behavior and Discord activity."><svg aria-hidden="true" class="icon"><use href="#i-gear"></use></svg><span>Settings</span><small>Feature</small></a>
+      <a href="features.html#settings" data-terms="Adjust performance, appearance, background tint, window behavior and Discord activity."><svg aria-hidden="true" class="icon"><use href="#i-gear"></use></svg><span>Settings</span><small>Feature</small></a>
       <a href="features.html#device" data-terms="Generate a machine summary for support without sharing personal identifiers."><svg aria-hidden="true" class="icon"><use href="#i-screen"></use></svg><span>Device</span><small>Feature</small></a>
       <a href="features.html#logs" data-terms="Filter recent events and copy diagnostic details for a support report."><svg aria-hidden="true" class="icon"><use href="#i-file"></use></svg><span>Logs</span><small>Feature</small></a>
       <a href="features.html#updates" data-terms="Check GitHub for a new version automatically or update on demand."><svg aria-hidden="true" class="icon"><use href="#i-reset"></use></svg><span>Updates</span><small>Feature</small></a>
@@ -128,11 +128,12 @@
   <main id="main">
     <section class="shell page-intro">
       <h1>Changelog.</h1>
-      <p>Release highlights for Zox on Windows.</p>
+      <p>Upcoming changes and release notes for Zox on Windows.</p>
     </section>
     <div class="shell rail-grid history">
       <nav class="version-links" aria-label="Jump to release">
         <h2>Releases</h2>
+        <a href="#v0.1.11">v0.1.11</a>
         <a href="#v0.1.10">v0.1.10</a>
         <a href="#v0.1.9">v0.1.9</a>
         <a href="#v0.1.8">v0.1.8</a>
@@ -146,8 +147,20 @@
         <a href="#v0.1.0">v0.1.0</a>
       </nav>
       <div class="timeline">
+        <article id="v0.1.11">
+          <div class="release-no">v0.1.11 <span>Latest</span></div>
+          <h2>Installer fixes and more reliable settings</h2>
+          <p>Zox-Setup.zip now carries Zox-Setup.exe beside Zox.exe, so the installer no longer embeds the app or downloads it from GitHub. This fixes the antivirus false positives from the old installer package.</p>
+          <p>If the .NET 8 Desktop Runtime is missing, the installer opens Microsoft's official download page instead of downloading and running the runtime installer.</p>
+          <p>Zox now uses a separate temporary file for each save. If replacing the settings file fails, Zox cleans up the temporary copy.</p>
+          <p>The background tint preview now rejects extra # signs and spaces between the # and the color. Three-digit colors still work when you leave the field.</p>
+          <div class="actions">
+            <a href="download.html" class="button button-small"><svg aria-hidden="true" class="icon"><use href="#i-download"></use></svg> Download</a>
+            <a href="https://github.com/Tcpzox/Zox/releases/tag/v0.1.11" class="text-link" target="_blank" rel="noopener noreferrer">Full release notes <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+          </div>
+        </article>
         <article id="v0.1.10">
-          <div class="release-no">v0.1.10 <span>Latest</span></div>
+          <div class="release-no">v0.1.10</div>
           <h2>A smaller online installer</h2>
           <p>The installer now downloads Zox from its GitHub release and checks the file against the published SHA-256 checksum.</p>
           <p>Setup now requires internet access. It installs directly into the app folder and cleans up the old staging copy.</p>
