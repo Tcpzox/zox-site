@@ -5,6 +5,7 @@
     <div class="shell rail-grid history">
       <nav class="version-links" aria-label="Jump to release">
         <h2>Releases</h2>
+        <a href="#v0.1.12">v0.1.12</a>
         <a href="#v0.1.11">v0.1.11</a>
         <a href="#v0.1.10">v0.1.10</a>
         <a href="#v0.1.9">v0.1.9</a>
@@ -19,8 +20,20 @@
         <a href="#v0.1.0">v0.1.0</a>
       </nav>
       <div class="timeline">
+        <article id="v0.1.12">
+          <div class="release-no">v0.1.12 <span>Latest</span></div>
+          <h2>Installer uninstall fixed, client repair and downgrade picker, fresh offsets</h2>
+          <p>Uninstalling removes the app again. Setup now keeps a copy of itself beside the app, so the Start Menu shortcut and Apps &amp; Features entry point at an uninstaller that can delete the install folder after the window closes. The uninstaller keeps your settings, flags and presets unless you choose to remove everything. Running the original installer again refreshes the shortcuts.</p>
+          <p>Settings &rarr; Roblox &rarr; Client adds Reinstall latest and Install an older build. Reinstall latest downloads the current production WindowsPlayer web client from Roblox's CDN and removes older versions; the downgrade picker lists the last 7 releases and requires confirming that Roblox can ban accounts using downgraded clients. Both refuse to run while Roblox is open. The hub now shows an Install Roblox button when no client is found.</p>
+          <p>The Offsets and Unfair pages show a banner when the active struct table does not match the installed Roblox client, with a Dump locally button. When Roblox is running and no online table passes the live check after an update, Zox dumps the table from the running client automatically.</p>
+          <p>Presets can be exported to a <code>.zoxpreset</code> file and imported back as a new preset; imports never overwrite and add a number to a taken name. The zero-cost code-signing routes are documented in <code>docs/signing.md</code>.</p>
+          <div class="actions">
+            <a href="download.html" class="button button-small">{{download}} Download</a>
+            <a href="https://github.com/Tcpzox/Zox/releases/tag/v0.1.12" class="text-link" target="_blank" rel="noopener noreferrer">Full release notes {{external}}</a>
+          </div>
+        </article>
         <article id="v0.1.11">
-          <div class="release-no">v0.1.11 <span>Latest</span></div>
+          <div class="release-no">v0.1.11</div>
           <h2>Installer fixes and more reliable settings</h2>
           <p>Zox-Setup.zip now carries Zox-Setup.exe beside Zox.exe, so the installer no longer embeds the app or downloads it from GitHub. This fixes the antivirus false positives from the old installer package.</p>
           <p>If the .NET 8 Desktop Runtime is missing, the installer opens Microsoft's official download page instead of downloading and running the runtime installer.</p>
